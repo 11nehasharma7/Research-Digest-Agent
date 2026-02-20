@@ -1,0 +1,15 @@
+AI Ethics: Who Decides What Is Fair?
+
+Ethical AI has moved from academic conferences to corporate boardrooms and government ministries. But fundamental disagreements persist about what fairness, transparency, and accountability actually mean in the context of machine learning systems.
+
+The concept of algorithmic fairness is contested. Mathematical definitions of fairness — such as equalised odds, calibration, and demographic parity — are mutually incompatible in many real-world settings, meaning any AI system must make trade-offs between competing notions of what is equitable.
+
+Facial recognition technology illustrates the tensions acutely. Research by MIT's Joy Buolamwini found that commercial facial recognition systems misidentify dark-skinned women at rates up to 34 percent higher than light-skinned men, reflecting biases in training data. Several cities including San Francisco and Boston have banned government use of the technology.
+
+Despite high-profile corporate AI ethics commitments, critics argue that voluntary principles rarely translate into binding constraints on product decisions. A 2022 analysis found that fewer than 20 percent of companies with published AI ethics guidelines had mechanisms to enforce them.
+
+Explainability is another flashpoint. Many high-performing AI systems, including deep neural networks, operate as "black boxes" whose decisions cannot be easily explained. This creates problems in high-stakes domains such as criminal justice, credit scoring, and medical diagnosis, where individuals have a right to understand decisions that affect them.
+
+The governance of AI ethics is itself fragmented. UNESCO adopted global AI ethics recommendations in 2021, but these are non-binding. The Council of Europe is developing a binding AI convention, while industry groups have proposed self-regulatory frameworks. Academic researchers argue that without independent auditing, self-regulation is insufficient.
+
+Diverse and inclusive AI development teams are widely cited as a structural solution to bias. Studies show that homogeneous development teams are more likely to overlook edge cases affecting underrepresented groups, leading to systematically unfair outcomes in deployed systems.

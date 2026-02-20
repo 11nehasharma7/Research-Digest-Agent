@@ -1,0 +1,15 @@
+AI's Carbon Footprint: The Environmental Cost of Intelligence
+
+The rapid expansion of artificial intelligence infrastructure is placing significant pressure on global energy systems. As AI models grow larger and more capable, their training and deployment costs in electricity and water consumption are becoming increasingly hard to ignore.
+
+Training a single large language model can emit as much carbon as five average American cars over their entire lifetimes, according to research published in the journal Nature Climate Change in 2023. Inference — the process of running a trained model to answer queries — adds ongoing energy demand at scale.
+
+Data centres that power AI systems consumed approximately 240 terawatt-hours of electricity globally in 2022, a figure projected to double by 2026 according to the International Energy Agency. Several large tech companies have acknowledged that their AI expansion plans conflict with their net-zero emissions targets.
+
+Water usage is an often-overlooked dimension. AI data centres use vast quantities of water for cooling. A University of California study estimated that training GPT-3 required approximately 700,000 litres of fresh water, raising concerns about AI's impact on water scarcity in drought-prone regions.
+
+Proponents argue that AI can help solve the very climate problems it contributes to. AI-optimised energy grids, climate modelling, materials science for green technology, and precision agriculture are cited as areas where AI could deliver significant emissions reductions that outweigh its own footprint.
+
+A 2024 report by the International Panel on AI and Climate found that the net environmental impact of AI is highly scenario-dependent. If powered by renewable energy, AI's climate contribution could be net positive. If powered primarily by fossil fuels, the opposite is true.
+
+Researchers from Carnegie Mellon University found significant variance in the carbon intensity of AI training depending on where and when computation occurs. Training in low-carbon grid regions such as the Pacific Northwest or Scandinavia produces dramatically lower emissions than training in coal-heavy grids.

@@ -1,0 +1,282 @@
+[
+  {
+    "source_id": "cce2b760",
+    "source_url": "https://en.wikipedia.org/wiki/Remote_work",
+    "title": "Remote work - Wikipedia",
+    "word_count": 17452,
+    "is_valid": true,
+    "error_message": null,
+    "metadata": {
+      "content_type": "text/html; charset=UTF-8",
+      "status_code": 200
+    },
+    "claims": [
+      {
+        "claim_id": "cce2b760_c00",
+        "text": "Web. ^ Bjørn, Pernille; Esbensen, Morten; Jensen, Rasmus Eskild; Matthiesen, Stina (2014). \"Does Distance Still Matter?",
+        "snippet": "…: Finding Common Ground for Multiparty Problems.\" Academy of Management Review 15.3 (1990): 545-47. Web. ^ Bjørn, Pernille; Esbensen, Morten; Jensen, Rasmus Eskild; Matthiesen, Stina (2014). \"Does Distance Still Matter? Revisiting the CSCW Fundamentals on Distributed Collaboration\" (PDF) . ACM Transactions on Computer…",
+        "confidence": 0.91
+      },
+      {
+        "claim_id": "cce2b760_c01",
+        "text": "Teasley. pp. 127– 149. ^ Gergle, D.; Kraut, R.",
+        "snippet": "…ennan, Susan (1991). Grounding in Communication . Washington, DC: L.B. Resnick, R.M. Levine, & S.D. Teasley. pp. 127– 149. ^ Gergle, D.; Kraut, R. E.; Fussell, S. R. (January 2013). \"Using Visual Information for grounding and awareness in collabo…",
+        "confidence": 0.957
+      },
+      {
+        "claim_id": "cce2b760_c02",
+        "text": "S2CID 145434302 . ^ Cherns, Albert (1987). \"Principles of Sociotechnical Design Revisted\".",
+        "snippet": "…e Longwall Method of Coal-Getting\". Human Relations . 4 : 3– 38. doi : 10.1177/001872675100400101 . S2CID 145434302 . ^ Cherns, Albert (1987). \"Principles of Sociotechnical Design Revisted\". Human Relations . 40 (3): 153– 161. doi : 10.1177/001872678704000303 . S2CID 145140507 . ^ a b c d…",
+        "confidence": 0.926
+      },
+      {
+        "claim_id": "cce2b760_c03",
+        "text": "JSTOR 258127 . ^ Herzberg, F., Mausner, B., & Snyderman, B.B., (1959).",
+        "snippet": "…of Working Life\". Academy of Management Review . 10 (3): 455– 464. doi : 10.5465/amr.1985.4278957 . JSTOR 258127 . ^ Herzberg, F., Mausner, B., & Snyderman, B.B., (1959). The motivation to work. New York: Wiley. ^ Royle, Orianna Rosa. \"Bosses are making their staff retu…",
+        "confidence": 0.968
+      },
+      {
+        "claim_id": "cce2b760_c04",
+        "text": "Malhotra, Arvind, Majchrzak, Ann, Carman, Robert & Lott, Vern (2001).",
+        "snippet": "…. Zimmerman & N. Bos (Eds.), Scientific Collaboration on the Internet. . Cambridge, MA:: MIT Press. Malhotra, Arvind, Majchrzak, Ann, Carman, Robert & Lott, Vern (2001). Radical innovation without collocation: A case study at Boeing-Rocketdyne. MIS Quarterly, 25(2). Ma…",
+        "confidence": 0.972
+      },
+      {
+        "claim_id": "cce2b760_c05",
+        "text": "Hillsdale, NJ, England: Lawrence Erlbaum Associates Kiesler, S., & Cummings, J. (2002).",
+        "snippet": "…s.), Intellectual teamwork: Social and technological foundations of cooperative work (pp. 111–145). Hillsdale, NJ, England: Lawrence Erlbaum Associates Kiesler, S., & Cummings, J. (2002). What do we know about proximity and distance in work groups? A legacy of research . In P. Hinds, &…",
+        "confidence": 0.963
+      },
+      {
+        "claim_id": "cce2b760_c06",
+        "text": "Kruger, J., Epley, N., Parker, J., & Ng, Z.-W. (2005).",
+        "snippet": "…mation for grounding and awareness in collaborative tasks. Human Computer Interaction, 28(1), 1-39. Kruger, J., Epley, N., Parker, J., & Ng, Z.-W. (2005). Egocentrism over e-mail: Can we communicate as well as we think? Journal of Personality and Social…",
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "source_id": "657c938b",
+    "source_url": "https://en.wikipedia.org/wiki/Telecommuting",
+    "title": "Remote work - Wikipedia",
+    "word_count": 17456,
+    "is_valid": true,
+    "error_message": null,
+    "metadata": {
+      "content_type": "text/html; charset=UTF-8",
+      "status_code": 200
+    },
+    "claims": [
+      {
+        "claim_id": "657c938b_c00",
+        "text": "Web. ^ Bjørn, Pernille; Esbensen, Morten; Jensen, Rasmus Eskild; Matthiesen, Stina (2014). \"Does Distance Still Matter?",
+        "snippet": "…: Finding Common Ground for Multiparty Problems.\" Academy of Management Review 15.3 (1990): 545-47. Web. ^ Bjørn, Pernille; Esbensen, Morten; Jensen, Rasmus Eskild; Matthiesen, Stina (2014). \"Does Distance Still Matter? Revisiting the CSCW Fundamentals on Distributed Collaboration\" (PDF) . ACM Transactions on Computer…",
+        "confidence": 0.91
+      },
+      {
+        "claim_id": "657c938b_c01",
+        "text": "Teasley. pp. 127– 149. ^ Gergle, D.; Kraut, R.",
+        "snippet": "…ennan, Susan (1991). Grounding in Communication . Washington, DC: L.B. Resnick, R.M. Levine, & S.D. Teasley. pp. 127– 149. ^ Gergle, D.; Kraut, R. E.; Fussell, S. R. (January 2013). \"Using Visual Information for grounding and awareness in collabo…",
+        "confidence": 0.957
+      },
+      {
+        "claim_id": "657c938b_c02",
+        "text": "S2CID 145434302 . ^ Cherns, Albert (1987). \"Principles of Sociotechnical Design Revisted\".",
+        "snippet": "…e Longwall Method of Coal-Getting\". Human Relations . 4 : 3– 38. doi : 10.1177/001872675100400101 . S2CID 145434302 . ^ Cherns, Albert (1987). \"Principles of Sociotechnical Design Revisted\". Human Relations . 40 (3): 153– 161. doi : 10.1177/001872678704000303 . S2CID 145140507 . ^ a b c d…",
+        "confidence": 0.926
+      },
+      {
+        "claim_id": "657c938b_c03",
+        "text": "JSTOR 258127 . ^ Herzberg, F., Mausner, B., & Snyderman, B.B., (1959).",
+        "snippet": "…of Working Life\". Academy of Management Review . 10 (3): 455– 464. doi : 10.5465/amr.1985.4278957 . JSTOR 258127 . ^ Herzberg, F., Mausner, B., & Snyderman, B.B., (1959). The motivation to work. New York: Wiley. ^ Royle, Orianna Rosa. \"Bosses are making their staff retu…",
+        "confidence": 0.968
+      },
+      {
+        "claim_id": "657c938b_c04",
+        "text": "Malhotra, Arvind, Majchrzak, Ann, Carman, Robert & Lott, Vern (2001).",
+        "snippet": "…. Zimmerman & N. Bos (Eds.), Scientific Collaboration on the Internet. . Cambridge, MA:: MIT Press. Malhotra, Arvind, Majchrzak, Ann, Carman, Robert & Lott, Vern (2001). Radical innovation without collocation: A case study at Boeing-Rocketdyne. MIS Quarterly, 25(2). Ma…",
+        "confidence": 0.972
+      },
+      {
+        "claim_id": "657c938b_c05",
+        "text": "Hillsdale, NJ, England: Lawrence Erlbaum Associates Kiesler, S., & Cummings, J. (2002).",
+        "snippet": "…s.), Intellectual teamwork: Social and technological foundations of cooperative work (pp. 111–145). Hillsdale, NJ, England: Lawrence Erlbaum Associates Kiesler, S., & Cummings, J. (2002). What do we know about proximity and distance in work groups? A legacy of research . In P. Hinds, &…",
+        "confidence": 0.963
+      },
+      {
+        "claim_id": "657c938b_c06",
+        "text": "Kruger, J., Epley, N., Parker, J., & Ng, Z.-W. (2005).",
+        "snippet": "…mation for grounding and awareness in collaborative tasks. Human Computer Interaction, 28(1), 1-39. Kruger, J., Epley, N., Parker, J., & Ng, Z.-W. (2005). Egocentrism over e-mail: Can we communicate as well as we think? Journal of Personality and Social…",
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "source_id": "e6b70cfd",
+    "source_url": "https://en.wikipedia.org/wiki/Work–life_balance",
+    "title": "Work–life balance - Wikipedia",
+    "word_count": 4482,
+    "is_valid": true,
+    "error_message": null,
+    "metadata": {
+      "content_type": "text/html; charset=UTF-8",
+      "status_code": 200
+    },
+    "claims": [
+      {
+        "claim_id": "e6b70cfd_c00",
+        "text": "PMID 30555399 . ^ Jones, F.; Burke, R.",
+        "snippet": "…. Frontiers in Psychology . 9 2414. doi : 10.3389/fpsyg.2018.02414 . ISSN 1664-1078 . PMC 6283975 . PMID 30555399 . ^ Jones, F.; Burke, R. J.; Westman, M. (2013). Work-Life Balance: A Psychological Perspective . Taylor & Francis. ISBN 978…",
+        "confidence": 1.0
+      },
+      {
+        "claim_id": "e6b70cfd_c01",
+        "text": "ISBN 9780226921846 . ^ a b Cicero, Marcus Tullius (1991).",
+        "snippet": "…totle (2013). Politics . Translated by Carnes Lord (2nd ed.). Chicago: University of Chicago Press. ISBN 9780226921846 . ^ a b Cicero, Marcus Tullius (1991). E. M. Atkins; M. T. Griffin (eds.). On Duties . Cambridge Texts in the History of Political Thought…",
+        "confidence": 0.84
+      },
+      {
+        "claim_id": "e6b70cfd_c02",
+        "text": "National Museum of Australia . 18 September 2024 .",
+        "snippet": "…ranslated by M. L. West. Oxford: Oxford University Press. ISBN 9780199538317 . ^ \"Eight-hour day\" . National Museum of Australia . 18 September 2024 . Retrieved 13 October 2025 . ^ \"Ford's Five-Dollar Day\" . The Henry Ford . 3 January 2014. ^ Raff, D…",
+        "confidence": 0.858
+      },
+      {
+        "claim_id": "e6b70cfd_c03",
+        "text": "Congressional Research Service. 8 March 2023. ^ Schor, Juliet B. (1992).",
+        "snippet": "…17/S0022050700004988 . JSTOR 2121179 . ^ The Fair Labor Standards Act (FLSA): An Overview (Report). Congressional Research Service. 8 March 2023. ^ Schor, Juliet B. (1992). The Overworked American: The Unexpected Decline of Leisure . New York: Basic Books. ISBN 9780465054…",
+        "confidence": 0.919
+      },
+      {
+        "claim_id": "e6b70cfd_c04",
+        "text": "Civil–Military Relations in Israel: Essays in Honor of Stuart A.",
+        "snippet": "…ase Syndrome in Religion-Army Relationships\". In Elisheva Rosman-Stollman; Aharon Kampinsky (eds.). Civil–Military Relations in Israel: Essays in Honor of Stuart A. Cohen . Lexington Books. pp. 127– 130. ISBN 978-0-7391-9417-1 . ^ Edwards, Rosalind (1993). \" 'Gree…",
+        "confidence": 0.867
+      },
+      {
+        "claim_id": "e6b70cfd_c05",
+        "text": "As cited in MacDermid 2005, p. 18. ^ Greenhaus, J.",
+        "snippet": "…bury; Scanzoni (1993). Structural-Functionalism, Sourcebook of Family Theories and Methods . p. 18. As cited in MacDermid 2005, p. 18. ^ Greenhaus, J. H.; Powell, G. N. (2006). \"When work and family are allies: A theory of work–family enrichment\". Ac…",
+        "confidence": 0.88
+      },
+      {
+        "claim_id": "e6b70cfd_c06",
+        "text": "Chesterton Duane Elgin Mahatma Gandhi Richard Gregg Tom Hodgkinson Harlan Hubbard Satish Kumar Helen Nearing Scott Nearing Peace Pilgrim Nick Rosen Dugald Semple E.",
+        "snippet": "…y Slow Small house Tiny house Transition town Notable writers Wendell Berry Ernest Callenbach G. K. Chesterton Duane Elgin Mahatma Gandhi Richard Gregg Tom Hodgkinson Harlan Hubbard Satish Kumar Helen Nearing Scott Nearing Peace Pilgrim Nick Rosen Dugald Semple E. F. Schumacher George Skene Keith Henry David Thoreau Leo Tolstoy Valluvar Modern-day adherents Mark…",
+        "confidence": 0.951
+      }
+    ]
+  },
+  {
+    "source_id": "5f305cd6",
+    "source_url": "https://en.wikipedia.org/wiki/Coworking",
+    "title": "Coworking - Wikipedia",
+    "word_count": 4198,
+    "is_valid": true,
+    "error_message": null,
+    "metadata": {
+      "content_type": "text/html; charset=UTF-8",
+      "status_code": 200
+    },
+    "claims": [
+      {
+        "claim_id": "5f305cd6_c00",
+        "text": "Coworking - Wikipedia Jump to content Search Search Coworking 37 languages Esperanto 日本語 Português Čeština Deutsch Polski Español Italiano Українська Русский Magyar 中文 தமிழ் Қазақша Slovenčina Nederlands Slovenščina Euskara Català Bahasa Indonesia Кыргызча فارسی Bahasa Melayu Български Svenska עברית Norsk bokmål Français العربية Türkçe বাংলা Gaeilge Suomi Ελληνικά Română Հայերեն 한국어 Edit links From Wikipedia, the free encyclopedia This article needs additional citations for verification .",
+        "snippet": "Coworking - Wikipedia Jump to content Search Search Coworking 37 languages Esperanto 日本語 Português Čeština Deutsch Polski Español Italiano Українська Русский Magyar 中文 தமிழ் Қазақша Slovenčina Nederlands Slovenščina Euskara Català Bahasa Indonesia Кыргызча فارسی Bahasa Melayu Български Svenska עברית Norsk bokmål Français العربية Türkçe বাংলা Gaeilge Suomi Ελληνικά Română Հայերեն 한국어 Edit links From Wikipedia, the free encyclopedia This article needs additional citations for verification . Please help improve this article by adding citations to reliable sources . Unsourced material may b…",
+        "confidence": 0.922
+      },
+      {
+        "claim_id": "5f305cd6_c01",
+        "text": "Please help improve this article by adding citations to reliable sources .",
+        "snippet": "…ks From Wikipedia, the free encyclopedia This article needs additional citations for verification . Please help improve this article by adding citations to reliable sources . Unsourced material may be challenged and removed. Find sources: \"Coworking\" – news · newspapers · b…",
+        "confidence": 0.993
+      },
+      {
+        "claim_id": "5f305cd6_c02",
+        "text": "In India during 2017 and 2018 indicates a marked increase. [ 32 ] While in 2017, the space leased was 1.9 million sq. ft., it increased more than two times to 3.9 million sq. ft. in 2018.",
+        "snippet": "…n In India , Coworking business is very popular in metro city as Tier 2 and Tier 3 Cities of India. In India during 2017 and 2018 indicates a marked increase. [ 32 ] While in 2017, the space leased was 1.9 million sq. ft., it increased more than two times to 3.9 million sq. ft. in 2018. India has the third-largest startup ecosystem after China and the US with more than 5,200 startups.…",
+        "confidence": 0.999
+      },
+      {
+        "claim_id": "5f305cd6_c03",
+        "text": "Ventures Park [ 64 ] was founded in 2016 in Abuja by Kola Aina.",
+        "snippet": "…orking space in Africa, in 2019 Cc-hub announces the acquisition [ 63 ] of IHub in Nairobi, Kenya . Ventures Park [ 64 ] was founded in 2016 in Abuja by Kola Aina. Its an artsy space for freelancer, entrepreneurs, professionals, and startups manage their operatio…",
+        "confidence": 0.959
+      },
+      {
+        "claim_id": "5f305cd6_c04",
+        "text": "Polk County Itemizer-Observer . 20 March 2019 .",
+        "snippet": "…e Coworking\" . Des Moines Register . Retrieved 2022-01-30 . ^ \"Indy Commons celebrates two years\" . Polk County Itemizer-Observer . 20 March 2019 . Retrieved 2022-01-30 . ^ Maxson, Erin. \"Home\" . COhatch - Indianapolis . Archived from the original…",
+        "confidence": 1.0
+      },
+      {
+        "claim_id": "5f305cd6_c05",
+        "text": "London: Routledge. pp. xi– xxx. doi : 10.4324/9781003183990-1 .",
+        "snippet": "…022-03-28 . ^ Shani, Serah (2021-10-11). Indigenous Elites in Africa – The case of Kenya's Maasai . London: Routledge. pp. xi– xxx. doi : 10.4324/9781003183990-1 . ISBN 9781003183990 . Retrieved 2022-03-28 . ^ \"Love your workspace, and you'll love your work more\"…",
+        "confidence": 0.925
+      },
+      {
+        "claim_id": "5f305cd6_c06",
+        "text": "Further reading [ edit ] DeGuzman, Genevieve V.; Tang, Andrew I. (August 2011).",
+        "snippet": "…r 2, 2017). \"The Members: Who Works in Coworking Spaces?\" . Deskmag . Retrieved September 4, 2023 . Further reading [ edit ] DeGuzman, Genevieve V.; Tang, Andrew I. (August 2011). Working in the UnOffice: A Guide to Coworking for Indie Workers, Small Businesses, and Nonprofits .…",
+        "confidence": 0.934
+      }
+    ]
+  },
+  {
+    "source_id": "1849dff6",
+    "source_url": "https://en.wikipedia.org/wiki/Virtual_office",
+    "title": "Virtual office - Wikipedia",
+    "word_count": 2315,
+    "is_valid": true,
+    "error_message": null,
+    "metadata": {
+      "content_type": "text/html; charset=UTF-8",
+      "status_code": 200
+    },
+    "claims": [
+      {
+        "claim_id": "1849dff6_c00",
+        "text": "Employees will be more productive if they believe their company trusts them, recognizes them, cares about them, and receives the proper training (including online processes, etc.), project management, and support to perform their tasks productively.",
+        "snippet": "…icies of employers in the virtual platform affect their employees' personal lives and productivity. Employees will be more productive if they believe their company trusts them, recognizes them, cares about them, and receives the proper training (including online processes, etc.), project management, and support to perform their tasks productively. When employees don't have to spend time, money, or resources on transportation between home and wor…",
+        "confidence": 0.778
+      },
+      {
+        "claim_id": "1849dff6_c01",
+        "text": "Although it still required a power source, it was considered portable as it could easily be transported.",
+        "snippet": "…d 1 April, The Osborne 1 became the first successful portable computer , designed by Adam Osborne . Although it still required a power source, it was considered portable as it could easily be transported. This was a first step in allowing professionals to work away from the office. 1982 ARPANET adopted…",
+        "confidence": 0.834
+      },
+      {
+        "claim_id": "1849dff6_c02",
+        "text": "Bibcode : 2021PLoSO..1660220R . doi : 10.1371/journal.pone.0260220 .",
+        "snippet": "…ot?—The impact of virtual office platform on the work-life balances\" . PLOS ONE . 16 (11) e0260220. Bibcode : 2021PLoSO..1660220R . doi : 10.1371/journal.pone.0260220 . ISSN 1932-6203 . PMC 8604353 . PMID 34797845 . ^ Vaknin, Sam. \"The Labour Divide – VI. The Future o…",
+        "confidence": 1.0
+      },
+      {
+        "claim_id": "1849dff6_c03",
+        "text": "Vol. 4, no. 27. p. 32. ^ \"My Word!\" . www.chriskern.net .",
+        "snippet": "…rkoff, John (12 July 1982). \" 'Virtual Office' can be almost anywhere you want it to\" . InfoWorld . Vol. 4, no. 27. p. 32. ^ \"My Word!\" . www.chriskern.net . Retrieved 6 September 2018 . ^ \"Search for a trade mark – Intellectual Property Office\" . trademark…",
+        "confidence": 0.956
+      },
+      {
+        "claim_id": "1849dff6_c04",
+        "text": "OCLC 32468688 . ^ FY 1998 Congressional Justification .",
+        "snippet": "…ew advice on leaving the rat race behind . Reading, Mass.: Addison-Wesley Pub. ISBN 0-201-48343-2 . OCLC 32468688 . ^ FY 1998 Congressional Justification . General Services Administration. 20 March 1997. ADA343841 – via Defense Technical Information Cente…",
+        "confidence": 0.975
+      },
+      {
+        "claim_id": "1849dff6_c05",
+        "text": "Pew Research Center's Social & Demographic Trends Project .",
+        "snippet": "…December 2020). \"How the Coronavirus Outbreak Has – and Hasn't – Changed the Way Americans Work\" . Pew Research Center's Social & Demographic Trends Project . Retrieved 14 February 2023 . ^ Woo, Erin (6 July 2021). \"Work at Home or the Office? Either Way, Th…",
+        "confidence": 0.961
+      },
+      {
+        "claim_id": "1849dff6_c06",
+        "text": "Onboarding: getting new hires off to a flying start .",
+        "snippet": "…): 44– 48. doi : 10.1002/nha3.20351 . ISSN 1939-4225 . PMC 9349552 . ^ Harpelund, Christian (2019). Onboarding: getting new hires off to a flying start . Morten Højberg, Kasper Ulf Nielsen. Emerald Group. ISBN 978-1-78769-581-8 . OCLC 1082208213 . ^ D.,…",
+        "confidence": 0.917
+      }
+    ]
+  }
+]

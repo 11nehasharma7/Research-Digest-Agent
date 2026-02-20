@@ -1,0 +1,15 @@
+AI and the Future of Work: Jobs at Risk and Jobs Created
+
+The debate over AI's impact on employment is one of the most consequential of our time. While some economists predict widespread job displacement, others argue that AI will create more jobs than it destroys, as has been the case with previous technological revolutions.
+
+A 2023 McKinsey Global Institute report estimated that generative AI could automate tasks representing 30 percent of hours worked across the US economy by 2030. The most exposed roles include data entry, customer service, and routine legal and financial analysis.
+
+However, the same report notes that AI is also generating entirely new categories of employment. Roles such as AI trainers, prompt engineers, model evaluators, and AI ethics officers did not exist a decade ago and are now among the fastest-growing job titles globally.
+
+Economists at MIT found that AI adoption in manufacturing firms led to a short-term increase in layoffs but a medium-term net positive effect on employment as companies expanded their operations. This pattern suggests the transition period is particularly painful for displaced workers.
+
+Low-income and lower-skilled workers face disproportionate risk. Research from the Brookings Institution indicates that workers without a college degree are more than twice as likely to work in roles highly susceptible to AI automation compared to college-educated counterparts.
+
+The need for reskilling and upskilling is widely acknowledged. Governments in Singapore, Germany, and Canada have launched national AI literacy programs targeting workers at risk of automation. Critics argue these programs are underfunded relative to the scale of the challenge.
+
+Not everyone agrees that displacement is inevitable. Researchers at Oxford's Future of Humanity Institute argue that most current AI systems lack the contextual reasoning, physical dexterity, and social intelligence required to fully automate most human jobs in the near term.
